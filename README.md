@@ -63,7 +63,19 @@ Certificado em **LGPD** e **uso responsável de Inteligência Artificial** (2026
 ## Experiência
 
 <details open>
-<summary><b>Sisand</b> — Analista de Implantação de Sistemas (ERP) &nbsp;·&nbsp; <i>abr 2022 — atual</i></summary>
+<summary><b>ADDLOG</b> — Analista de Suporte de TI &nbsp;·&nbsp; <i>nov 2026 — atual</i></summary>
+<br>
+
+- Atendimento de chamados via CRM e suporte a clientes e técnicos de campo em instalações, manutenções e desinstalações de equipamentos de rastreamento
+- Relatórios diários de conexão de rastreamento para identificação e resolução de problemas
+- Criação e acompanhamento de KPIs operacionais e métricas de MTBF para análise de confiabilidade e apoio à manutenção preventiva
+- Planilhas de dados e indicadores com alertas de prazos, controle de estoque e gestão do fluxo de reparo de equipamentos
+- Criação e atualização de POPs (Procedimentos Operacionais Padrão) e vídeos demonstrativos do sistema
+
+</details>
+
+<details>
+<summary><b>Sisand</b> — Analista de Implantação de Sistemas (ERP) &nbsp;·&nbsp; <i>abr 2022 — out 2026</i></summary>
 <br>
 
 - Ciclo completo de implantação do ERP Vision: parametrização, modelagem de dados, carga, validações técnicas e acompanhamento até o go-live
